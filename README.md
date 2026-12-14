@@ -13,6 +13,7 @@ I'm studying Artificial Intelligence at Tianjin Normal University. I like turnin
 - **[The Rust Course](https://course.rs)**: collaborator since 2024.
 - **[MCSL2](https://github.com/MCSLTeam/MCSL2)**: backend for a Minecraft server launcher.
 - **[qwq.my](https://github.com/SnowballXueQiu/qwq.my)**: my site, a drawing that tears open onto a 3D world you can play with. Built with Next.js, Three.js and Remotion.
+- **[Respan.ai](https://respan.ai/)**: my company, an AI research company building real-time foundation models and gateway infrastructure.
 
 ![Timeline: 2021.09 co-founded Vastsea; 2024.08 collaborator on The Rust Course; 2024.11 head of tech at KLPBBS; 2025.07 3rd Prize and Excellence Award at AdventureX; 2025.09 started a degree in AI at Tianjin Normal University; 2026.10 invited to teach at Hainan Bielefeld UAS; now working at Respan.](assets/timeline.en.svg)
 
