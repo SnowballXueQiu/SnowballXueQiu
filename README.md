@@ -1,4 +1,4 @@
-![Snowball_233, student and developer. Dev at Vastsea & KLPBBS, now working at Respan.](assets/header.en.svg) 
+![Snowball_233, student and developer. Dev at Vastsea & KLPBBS, now working at Respan.](assets/header.en.svg)  
 
 **English** · [简体中文](./README.zh-CN.md)
 
